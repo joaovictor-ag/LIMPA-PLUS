@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo | LIMPA+</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="{{ url_for('home') }}" class="logo">
+        LIMPA+
+    </a>
+
+    <ul class="menu">
+        <li><a href="{{ url_for('home') }}">Início</a></li>
+        <li><a href="{{ url_for('chamado') }}">Abrir Chamado</a></li>
+        <li><a href="{{ url_for('informacoes') }}">Informações</a></li>
+    </ul>
+</nav>
+
+<section class="painel-admin">
+
+    <h1>Painel Administrativo</h1>
+
+    <div class="dashboard">
+
+        <div class="card-dashboard">
+            <h3>Total</h3>
+            <span>{{ total }}</span>
+        </div>
+
+        <div class="card-dashboard">
+            <h3>Abertos</h3>
+            <span>{{ abertos }}</span>
+        </div>
+
+        <div class="card-dashboard">
+            <h3>Em análise</h3>
+            <span>{{ analise }}</span>
+        </div>
+
+        <div class="card-dashboard">
+            <h3>Resolvidos</h3>
+            <span>{{ resolvidos }}</span>
+        </div>
+
+    </div>
+    
+    <form class="pesquisa-admin" method="GET" action="/admin">
+
+        <input
+            type="text"
+            name="protocolo"
+            placeholder="Pesquisar protocolo..."
+        >
+
+        <button type="submit">
+            Pesquisar
+        </button>
+
+        <a href="/admin" class="btn-limpar">
+            Limpar
+        </a>
+
+    </form>
+
+    <div class="grafico-container">
+        <canvas id="graficoStatus"></canvas>
+    </div>
+
+    <table class="tabela-admin">
+
+        <thead>
+
+            <tr>
+                <th>Protocolo</th>
+                <th>Nome</th>
+                <th>Local</th>
+                <th>Categoria</th>
+                <th>Status</th>
+                <th>Ações</th>
+                <th>Foto</th>
+                <th>Data</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            {% for chamado in chamados %}
+
+<tr>
+
+    <td>{{ chamado[1] }}</td>
+    <td>{{ chamado[2] }}</td>
+    <td>{{ chamado[3] }}</td>
+    <td>{{ chamado[4] }}</td>
+
+    <td>{{ chamado[5] }}</td>
+
+    <td>
+
+        <form action="/alterar_status/{{ chamado[0] }}" method="POST">
+
+            <select name="status">
+
+                <option value="Aberto"
+                {% if chamado[5] == "Aberto" %}selected{% endif %}>
+                    Aberto
+                </option>
+
+                <option value="Em análise"
+                {% if chamado[5] == "Em análise" %}selected{% endif %}>
+                    Em análise
+                </option>
+
+                <option value="Resolvido"
+                {% if chamado[5] == "Resolvido" %}selected{% endif %}>
+                    Resolvido
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Atualizar
+            </button>
+
+        </form>
+
+    </td>
+
+    <td>
+
+    {% if chamado[7] %}
+
+    <img
+        src="{{ url_for('static', filename='uploads/' + chamado[7]) }}"
+        class="miniatura"
+        alt="Foto da ocorrência"
+    >
+
+    {% else %}
+
+    Sem foto
+
+    {% endif %}
+
+</td>
+
+<td>{{ chamado[6] }}</td>
+
+</tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    const abertos = {{ abertos }};
+    const analise = {{ analise }};
+    const resolvidos = {{ resolvidos }};
+</script>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

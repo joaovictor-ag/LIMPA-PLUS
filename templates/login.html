@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Administrativo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="{{ url_for('home') }}" class="logo">LIMPA+</a>
+</nav>
+
+<section class="login-container">
+
+    <h1>Painel Administrativo</h1>
+
+    <form id="loginForm">
+
+        <label>Usuário</label>
+        <input type="text" id="usuario" required>
+
+        <label>Senha</label>
+        <input type="password" id="senha" required>
+
+        <button type="submit">
+            Entrar
+        </button>
+
+    </form>
+
+    <p id="erroLogin"></p>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

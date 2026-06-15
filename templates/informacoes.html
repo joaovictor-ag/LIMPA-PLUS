@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIMPA+ | Mais Informações</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="{{ url_for('home') }}" class="logo">LIMPA+</a>
+
+        <ul class="menu">
+            <li><a href="{{ url_for('home') }}">Início</a></li>
+            <li><a href="{{ url_for('chamado') }}">Abrir Chamado</a></li>
+            <li><a href="{{ url_for('informacoes') }}">Mais Informações</a></li>
+            <li><a href="{{ url_for('login') }}">Área Administrativa</a></li>
+        </ul>
+    </nav>
+
+    <section class="pagina-info">
+        <h1>Sobre o LIMPA+</h1>
+
+        <p>
+            O LIMPA+ é uma plataforma desenvolvida com o objetivo de incentivar
+            a participação da população na preservação dos espaços públicos e
+            na promoção da sustentabilidade urbana.
+        </p>
+
+        <p>
+            Através da plataforma, os cidadãos podem registrar ocorrências
+            relacionadas ao descarte irregular de lixo, acúmulo de resíduos,
+            terrenos abandonados e outros problemas que afetam a limpeza e a
+            qualidade de vida da comunidade.
+        </p>
+    </section>
+
+    <section class="info-bloco">
+        <h2>Nossa Missão</h2>
+
+        <p>
+            Nossa missão é aproximar a população dos órgãos responsáveis,
+            facilitando a comunicação e contribuindo para uma cidade mais limpa,
+            organizada e sustentável.
+        </p>
+    </section>
+
+    <section class="info-bloco">
+        <h2>Como Atuamos</h2>
+
+        <p>
+            Ao receber um relato, o sistema organiza as informações fornecidas
+            pelo cidadão, incluindo descrição, localização e imagens do local.
+        </p>
+
+        <p>
+            Essas informações podem ser utilizadas para auxiliar na identificação
+            dos problemas e no encaminhamento aos órgãos responsáveis pela
+            fiscalização e manutenção urbana.
+        </p>
+    </section>
+
+    <section class="info-bloco">
+        <h2>Importante</h2>
+
+        <p>
+            O LIMPA+ não realiza diretamente serviços de limpeza urbana.
+        </p>
+
+        <p>
+            A plataforma atua como uma ferramenta de apoio para registro e
+            comunicação das ocorrências, contribuindo para que os problemas
+            sejam identificados e encaminhados aos setores competentes.
+        </p>
+    </section>
+
+    <section class="info-bloco">
+        <h2>Benefícios para a Comunidade</h2>
+
+        <ul class="beneficios">
+            <li>✔ Incentiva a participação cidadã.</li>
+            <li>✔ Facilita a comunicação de problemas urbanos.</li>
+            <li>✔ Promove a conscientização ambiental.</li>
+            <li>✔ Auxilia na preservação dos espaços públicos.</li>
+            <li>✔ Contribui para uma cidade mais limpa e sustentável.</li>
+        </ul>
+    </section>
+
+    <section class="info-bloco">
+        <h2>Juntos Fazemos a Diferença</h2>
+
+        <p>
+            Pequenas ações geram grandes mudanças. Ao reportar um problema,
+            você contribui para a construção de uma cidade melhor para todos.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 LIMPA+ - Cidade Limpa, Futuro Melhor.</p>
+    </footer>
+
+</body>
+</html>

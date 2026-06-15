@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIMPA+ | Início</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="{{ url_for('home') }}" class="logo">LIMPA+</a>
+
+        <ul class="menu">
+            <li><a href="{{ url_for('home') }}">Início</a></li>
+            <li><a href="{{ url_for('chamado') }}">Abrir Chamado</a></li>
+            <li><a href="{{ url_for('informacoes') }}">Mais Informações</a></li>
+            <li><a href="{{ url_for('login') }}">Área Administrativa</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ajude a Construir uma Cidade Mais Limpa</h1>
+
+            <p>
+                O LIMPA+ é uma plataforma que permite aos cidadãos reportar
+                locais com descarte irregular de lixo, entulho e outros resíduos,
+                contribuindo para um ambiente mais limpo e sustentável.
+            </p>
+
+            <a href="/chamado" class="btn">
+                Abrir Chamado
+            </a>
+        </div>
+    </section>
+
+    <section class="como-funciona">
+        <h2>Como Funciona?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>📸 1. Tire uma Foto</h3>
+                <p>
+                    Registre o local com descarte irregular ou acúmulo de resíduos.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📝 2. Abra um Chamado</h3>
+                <p>
+                    Informe a localização e descreva o problema encontrado.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏛️ 3. Encaminhamento</h3>
+                <p>
+                    O relato pode ser encaminhado aos órgãos responsáveis para análise.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="objetivo">
+        <h2>Nosso Objetivo</h2>
+
+        <p>
+            Promover a conscientização ambiental e facilitar a comunicação
+            entre a população e os órgãos responsáveis pela limpeza urbana,
+            incentivando a participação cidadã na preservação dos espaços públicos.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 LIMPA+ - Cidade Limpa, Futuro Melhor.</p>
+
+        <a href="/login.html" class="admin-link">
+            Área Restrita
+        </a>
+    </footer>
+
+</body>
+</html>

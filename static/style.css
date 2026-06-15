@@ -1,0 +1,519 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f5;
+    color:#333;
+}
+
+/* MENU */
+
+nav{
+    background:#1f6d43;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.logo:hover{
+    opacity:0.9;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#c8ffd6;
+}
+
+/* HERO */
+
+.hero{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb')
+    center/cover;
+}
+
+.hero-content{
+    max-width:800px;
+    color:white;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#2e8b57;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#246b44;
+}
+
+/* COMO FUNCIONA */
+
+.como-funciona{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.como-funciona h2{
+    margin-bottom:40px;
+    color:#1f6d43;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+/* OBJETIVO */
+
+.objetivo{
+    background:white;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.objetivo h2{
+    color:#1f6d43;
+    margin-bottom:25px;
+}
+
+.objetivo p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+
+/* PÁGINA DE CHAMADOS */
+
+
+.pagina-chamado {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+}
+
+.pagina-chamado h1 {
+    text-align: center;
+    color: #1f6d43;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#formChamado {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.08);
+}
+
+#formChamado label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#formChamado input,
+#formChamado select,
+#formChamado textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#formChamado textarea {
+    resize: vertical;
+}
+
+#formChamado button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    background: #1f6d43;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#formChamado button:hover {
+    background: #14502f;
+}
+
+#previewImagem {
+    display: none;
+    margin-top: 20px;
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#resultado {
+    margin-top: 30px;
+}
+
+/* info */
+
+/* PÁGINA DE INFORMAÇÕES */
+
+.pagina-info{
+    text-align:center;
+    padding:80px 10%;
+    background:#ffffff;
+}
+
+.pagina-info h1{
+    color:#1f6d43;
+    margin-bottom:25px;
+    font-size:2.5rem;
+}
+
+.pagina-info p{
+    max-width:900px;
+    margin:20px auto;
+    line-height:1.8;
+}
+
+.info-bloco{
+    background:white;
+    max-width:1000px;
+    margin:30px auto;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+.info-bloco h2{
+    color:#1f6d43;
+    margin-bottom:15px;
+}
+
+.info-bloco p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.beneficios{
+    list-style:none;
+    margin-top:15px;
+}
+
+.beneficios li{
+    padding:10px 0;
+    font-size:1.1rem;
+}
+
+
+/* HISTÓRICO DE CHAMADOS */
+
+
+.historico {
+    margin-top: 50px;
+}
+
+.historico h2 {
+    color: #1f6d43;
+    margin-bottom: 20px;
+}
+
+.card-chamado {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.08);
+}
+
+.card-chamado h3 {
+    color: #1f6d43;
+    margin-bottom: 10px;
+}
+
+.status-aberto {
+    color: #d35400;
+    font-weight: bold;
+}
+
+.sucesso {
+    background: #eafaf1;
+    border-left: 5px solid #27ae60;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* LOGIN */
+
+.login-container{
+    max-width:500px;
+    margin:80px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.login-container h1{
+    text-align:center;
+    color:#1f6d43;
+    margin-bottom:20px;
+}
+
+.login-container input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+}
+
+.login-container button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#1f6d43;
+    color:white;
+    cursor:pointer;
+}
+
+/* ADMIN */
+
+.admin-container{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.admin-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow:0 0 8px rgba(0,0,0,.08);
+}
+
+.admin-card select{
+    padding:10px;
+    margin-top:10px;
+}
+
+.admin-card button{
+    margin-left:10px;
+    padding:10px;
+}
+
+/* PAINEL ADMINISTRATIVO */
+
+.painel-admin {
+    max-width: 1300px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.painel-admin h1 {
+    text-align: center;
+    color: #1f6d43;
+    margin-bottom: 30px;
+}
+
+.tabela-admin {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+
+.tabela-admin th {
+    background: #1f6d43;
+    color: white;
+    padding: 15px;
+}
+
+.tabela-admin td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabela-admin tr:hover {
+    background: #f5f5f5;
+}
+
+.tabela-admin select{
+    padding:8px;
+    border-radius:6px;
+}
+
+.tabela-admin button{
+    padding:8px 12px;
+    margin-left:5px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#1f6d43;
+    color:white;
+}
+
+.tabela-admin button:hover{
+    background:#14502f;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card-dashboard{
+    background:white;
+    padding:20px;
+    min-width:180px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+}
+
+.card-dashboard h3{
+    color:#1f6d43;
+    margin-bottom:10px;
+}
+
+.card-dashboard span{
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* PESQUISA */
+
+.pesquisa-admin{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.pesquisa-admin input{
+    width:300px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.pesquisa-admin button{
+    background:#1f6d43;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.grafico-container{
+    width:500px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+}
+
+.btn-limpar{
+    background:#666;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    display:inline-block;
+}
+
+.btn-limpar:hover{
+    background:#444;
+}
+
+.miniatura{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
