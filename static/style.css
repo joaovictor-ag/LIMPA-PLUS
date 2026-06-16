@@ -517,3 +517,17 @@ footer{
     border-radius: 8px;
     border: 1px solid #ccc;
 }
+
+.btn-exportar{
+    display:inline-block;
+    background:#1f6d43;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.btn-exportar:hover{
+    background:#14502f;
+}

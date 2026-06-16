@@ -1,8 +1,9 @@
-from flask import Flask, render_template, request, redirect
+from flask import Flask, render_template, request, redirect, send_file
 import sqlite3
 import random
 import os
 from werkzeug.utils import secure_filename
+from openpyxl import Workbook
 
 app = Flask(__name__)
 
@@ -182,6 +183,57 @@ def alterar_status(id):
 
     return redirect("/admin")
 
+@app.route("/exportar_excel")
+def exportar_excel():
+
+    conexao = sqlite3.connect("database/limpa.db")
+    cursor = conexao.cursor()
+
+    cursor.execute("""
+        SELECT
+            protocolo,
+            nome,
+            email,
+            local,
+            categoria,
+            descricao,
+            status,
+            data_abertura
+        FROM chamados
+        ORDER BY id DESC
+    """)
+
+    chamados = cursor.fetchall()
+
+    conexao.close()
+
+    wb = Workbook()
+    ws = wb.active
+
+    ws.title = "Chamados"
+
+    ws.append([
+        "Protocolo",
+        "Nome",
+        "Email",
+        "Local",
+        "Categoria",
+        "Descrição",
+        "Status",
+        "Data"
+    ])
+
+    for chamado in chamados:
+        ws.append(chamado)
+
+    arquivo = "relatorio_chamados.xlsx"
+
+    wb.save(arquivo)
+
+    return send_file(
+        arquivo,
+        as_attachment=True
+    )
 
 if __name__ == "__main__":
     app.run(debug=True)
